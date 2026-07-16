@@ -1,0 +1,1 @@
+Tutaj dodaj lokalny film, np. hero-beauty.mp4. Następnie w index.html dodaj element <video> i odwołanie video/hero-beauty.mp4.

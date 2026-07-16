@@ -1,0 +1,9 @@
+{
+  "name": "Beauté Szczecin",
+  "short_name": "Beauté",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f4",
+  "theme_color": "#1c1816",
+  "icons": [{"src":"icons/favicon.svg","sizes":"any","type":"image/svg+xml"}]
+}
